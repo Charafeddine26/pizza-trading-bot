@@ -1,0 +1,30 @@
+{
+  "name": "pizza-bot",
+  "version": "1.0.0",
+  "description": "Local PIZZA simulation bot and encrypted wallet setup for Robinhood Chain",
+  "private": true,
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "verify": "node src/verify.mjs",
+    "wallet:create": "node src/wallet-cli.mjs create",
+    "wallet:check": "node src/wallet-cli.mjs check",
+    "verify:router": "node src/verify-router.mjs",
+    "live": "node src/live-cli.mjs",
+    "test:ui": "node test/ui.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "ethers": "^6.17.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1"
+  }
+}

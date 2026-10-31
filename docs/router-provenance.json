@@ -1,0 +1,8 @@
+{
+  "address": "0x8876789976dEcBfCbBbe364623C63652db8C0904",
+  "chainId": "4663",
+  "verifiedAt": "2026-09-01T15:13:11Z",
+  "runtimeMatch": "match",
+  "contract": "UniversalRouter",
+  "source": "https://sourcify.dev/server/v2/contract/4663/0x8876789976dEcBfCbBbe364623C63652db8C0904?fields=all"
+}

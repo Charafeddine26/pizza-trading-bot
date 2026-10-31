@@ -1,0 +1,174 @@
+{
+  "checkedAt": "2026-10-30T22:26:49.288Z",
+  "rpc": "https://robinhood.api.pocket.network",
+  "verification": {
+    "at": 1793399208843,
+    "chainId": 4663,
+    "contracts": {
+      "pizza": {
+        "address": "0xd086f891229cd123aadfcae7c4b40150a80fd9d7",
+        "codeHash": "0xcb03a61e249a0a25789c307bcddae0e4d6c4eb55d8b551249d56e19efd75cc0c"
+      },
+      "usdg": {
+        "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "codeHash": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6"
+      },
+      "manager": {
+        "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+        "codeHash": "0xbd3881180b547f5fe817545743cfb4343e96b1bc6640dcd70c106b0066e95626"
+      },
+      "stateView": {
+        "address": "0xf3334192d15450cdd385c8b70e03f9a6bd9e673b",
+        "codeHash": "0x7d9c591e0956fd89d98feb4ffcfe8bf1f7a62bd485edd979fa21d104b49878a6"
+      },
+      "quoter": {
+        "address": "0x8dc178efb8111bb0973dd9d722ebeff267c98f94",
+        "codeHash": "0xd707b1da8cb165e5ea35a3b4450d971eb562ec171e23492aa117036b78a868f6"
+      },
+      "router": {
+        "address": "0x8876789976decbfcbbbe364623c63652db8c0904",
+        "codeHash": "0x2ce6aaaf9f4151f5e1cbf774668772f17f532ae11b15e9284fd0a072a8b0fbde"
+      },
+      "permit2": {
+        "address": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+        "codeHash": "0x5208783f52488f7d3493e5e38311ab707c1d75457fe472a19b0b4d57d66a7fca"
+      },
+      "hook": {
+        "address": "0x4e3468951d49f2eea976ed0d6e75ffcb44a9a544",
+        "codeHash": "0xc41a91106002f15bf70ae266824317f3f3ac638ac72ca5253bae395fa47ee631"
+      },
+      "feePlugin": {
+        "address": "0xe2aebc987592593b667ec29178d0a83929db78b6",
+        "codeHash": "0xfe7b23fa807bff5916db37b7a9bac6866e694dd9613085bb53bacf6572d17e1a"
+      },
+      "usdgImplementation": {
+        "address": "0x68184c449e1a8f34fa18d289737129fd27b66f8f",
+        "codeHash": "0x3a551ac5c744af57e68a1d1431ac403c0f516ffd7d224a75746aee11fc4f3baf"
+      },
+      "pizzaImplementation": {
+        "address": "0xedf3f3981e98077591c1b909bccff0e572bd50f8",
+        "codeHash": "0x097429398ae8c7a8bebf9cc1b3a1731fede5a861d6b16e4e40031ef0803e4c9f"
+      }
+    },
+    "poolKey": [
+      "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "0xd086f891229cD123aAdfCAe7C4b40150A80fd9D7",
+      8388608,
+      8,
+      "0x4e3468951D49f2EEa976eD0D6e75fFCb44a9a544"
+    ],
+    "initializationTx": "0x4cb1f738f66fd042b97cd5fce3731935d1427a902d4d4800b8dda5c338e0af65"
+  },
+  "snapshot": {
+    "source": "chain",
+    "block": 102075891,
+    "blockTag": "0x6158df3",
+    "blockHash": "0xc9dfd337a15653e92c50004fb0b13ed4ee8410cfeed2e4622979c5c40257faa5",
+    "blockTime": 1793399208000,
+    "at": 1793399209067,
+    "spotPrice": "2082819135236178",
+    "spot": 0.002082819135236178,
+    "gasPriceWei": "20048000",
+    "liquidity": "5525235107542059476",
+    "lpFeePpm": 0,
+    "verified": {
+      "at": 1793399208843,
+      "chainId": 4663,
+      "contracts": {
+        "pizza": {
+          "address": "0xd086f891229cd123aadfcae7c4b40150a80fd9d7",
+          "codeHash": "0xcb03a61e249a0a25789c307bcddae0e4d6c4eb55d8b551249d56e19efd75cc0c"
+        },
+        "usdg": {
+          "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+          "codeHash": "0x864cc9ad53b338b82da1f7cab85ab0b3d5c8861acb422b6fec63cf36234f36a6"
+        },
+        "manager": {
+          "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "codeHash": "0xbd3881180b547f5fe817545743cfb4343e96b1bc6640dcd70c106b0066e95626"
+        },
+        "stateView": {
+          "address": "0xf3334192d15450cdd385c8b70e03f9a6bd9e673b",
+          "codeHash": "0x7d9c591e0956fd89d98feb4ffcfe8bf1f7a62bd485edd979fa21d104b49878a6"
+        },
+        "quoter": {
+          "address": "0x8dc178efb8111bb0973dd9d722ebeff267c98f94",
+          "codeHash": "0xd707b1da8cb165e5ea35a3b4450d971eb562ec171e23492aa117036b78a868f6"
+        },
+        "router": {
+          "address": "0x8876789976decbfcbbbe364623c63652db8c0904",
+          "codeHash": "0x2ce6aaaf9f4151f5e1cbf774668772f17f532ae11b15e9284fd0a072a8b0fbde"
+        },
+        "permit2": {
+          "address": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "codeHash": "0x5208783f52488f7d3493e5e38311ab707c1d75457fe472a19b0b4d57d66a7fca"
+        },
+        "hook": {
+          "address": "0x4e3468951d49f2eea976ed0d6e75ffcb44a9a544",
+          "codeHash": "0xc41a91106002f15bf70ae266824317f3f3ac638ac72ca5253bae395fa47ee631"
+        },
+        "feePlugin": {
+          "address": "0xe2aebc987592593b667ec29178d0a83929db78b6",
+          "codeHash": "0xfe7b23fa807bff5916db37b7a9bac6866e694dd9613085bb53bacf6572d17e1a"
+        },
+        "usdgImplementation": {
+          "address": "0x68184c449e1a8f34fa18d289737129fd27b66f8f",
+          "codeHash": "0x3a551ac5c744af57e68a1d1431ac403c0f516ffd7d224a75746aee11fc4f3baf"
+        },
+        "pizzaImplementation": {
+          "address": "0xedf3f3981e98077591c1b909bccff0e572bd50f8",
+          "codeHash": "0x097429398ae8c7a8bebf9cc1b3a1731fede5a861d6b16e4e40031ef0803e4c9f"
+        }
+      },
+      "poolKey": [
+        "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+        "0xd086f891229cD123aAdfCAe7C4b40150A80fd9D7",
+        8388608,
+        8,
+        "0x4e3468951D49f2EEa976eD0D6e75fFCb44a9a544"
+      ],
+      "initializationTx": "0x4cb1f738f66fd042b97cd5fce3731935d1427a902d4d4800b8dda5c338e0af65"
+    }
+  },
+  "quotes": [
+    {
+      "side": "buy",
+      "amountIn": "10000000",
+      "amountOut": "4704974718065775193711",
+      "minOut": "4657924970885117441773",
+      "impactBps": 0,
+      "gasUnits": "949404",
+      "gasWei": "19033651392000",
+      "gasEth": "0.000019033651392",
+      "gasUsdg": null,
+      "gasKind": "quoter-planning",
+      "effectivePrice": "2146878720139573",
+      "effective": 0.002146878720139573,
+      "block": 102075891,
+      "blockHash": "0xc9dfd337a15653e92c50004fb0b13ed4ee8410cfeed2e4622979c5c40257faa5",
+      "blockTime": 1793399208000,
+      "at": 1793399209288,
+      "source": "chain"
+    },
+    {
+      "side": "sell",
+      "amountIn": "1000000000000000000000",
+      "amountOut": "2041145",
+      "minOut": "2020733",
+      "impactBps": 0,
+      "gasUnits": "639276",
+      "gasWei": "12816205248000",
+      "gasEth": "0.000012816205248",
+      "gasUsdg": null,
+      "gasKind": "quoter-planning",
+      "effectivePrice": "2020733000000000",
+      "effective": 0.002020733,
+      "block": 102075891,
+      "blockHash": "0xc9dfd337a15653e92c50004fb0b13ed4ee8410cfeed2e4622979c5c40257faa5",
+      "blockTime": 1793399208000,
+      "at": 1793399209249,
+      "source": "chain"
+    }
+  ],
+  "notice": "Read-only verification. Quoter gas is a planning estimate. No wallet, approvals, signatures, or transactions."
+}

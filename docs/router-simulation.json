@@ -1,0 +1,73 @@
+{
+  "at": "2026-10-30T22:32:20.213Z",
+  "block": 102079022,
+  "account": "0x0000000000000000000000000000000000000b07",
+  "method": "eth_call and eth_estimateGas with ephemeral balances and allowances. No transactions signed, approvals requested, or state persisted on chain.",
+  "results": [
+    {
+      "side": "buy",
+      "result": "0x",
+      "estimateGas": 475012,
+      "quote": {
+        "side": "buy",
+        "amountIn": "10000000",
+        "amountOut": "4659299304080862740883",
+        "minOut": "4612706311040054113474",
+        "impactBps": 0,
+        "gasUnits": "949188",
+        "gasWei": "19010337264000",
+        "gasEth": "0.000019010337264",
+        "gasUsdg": null,
+        "gasKind": "quoter-planning",
+        "effectivePrice": "2167924711804433",
+        "effective": 0.002167924711804433,
+        "block": 102079022,
+        "blockHash": "0x7fe127040587fe18e1a49c3b9d7b42c1da6082df906bc4b66aebacff96b839a1",
+        "blockTime": 1793399538000,
+        "at": 1793399539213,
+        "source": "chain"
+      }
+    },
+    {
+      "side": "sell",
+      "result": "0x",
+      "estimateGas": 319100,
+      "quote": {
+        "side": "sell",
+        "amountIn": "1000000000000000000000",
+        "amountOut": "2061156",
+        "minOut": "2040544",
+        "impactBps": 0,
+        "gasUnits": "639268",
+        "gasWei": "12803259504000",
+        "gasEth": "0.000012803259504",
+        "gasUsdg": null,
+        "gasKind": "quoter-planning",
+        "effectivePrice": "2040544000000000",
+        "effective": 0.002040544,
+        "block": 102079022,
+        "blockHash": "0x7fe127040587fe18e1a49c3b9d7b42c1da6082df906bc4b66aebacff96b839a1",
+        "blockTime": 1793399538000,
+        "at": 1793399539831,
+        "source": "chain"
+      }
+    }
+  ],
+  "approvalChecks": [
+    {
+      "target": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+      "label": "ERC20 allowance: 0x5fc5360d0400a0fd4f2af552add042d716f1d168 → Permit2",
+      "result": "0x0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "target": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      "label": "Permit2 allowance: 0x5fc5360d0400a0fd4f2af552add042d716f1d168 → router (expires in 24 hours)",
+      "result": "0x"
+    },
+    {
+      "target": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      "label": "Permit2 allowance: 0xd086f891229cd123aadfcae7c4b40150a80fd9d7 → router (expires in 24 hours)",
+      "result": "0x"
+    }
+  ]
+}

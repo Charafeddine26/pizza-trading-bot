@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-10-30",
+  "unitTests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "browserChecks": [
+    "settings save",
+    "unsaved-settings guard",
+    "simulated fill",
+    "duplicate fill prevention",
+    "pause",
+    "mobile overflow",
+    "CSRF",
+    "wallet directory not served",
+    "live action phrase guard"
+  ],
+  "chainChecks": [
+    "chain ID 4663",
+    "token decimals",
+    "pool Initialize event and hash",
+    "hook plugin mapping",
+    "deployment and implementation fingerprints",
+    "executable buy and sell quotes",
+    "complete buy and sell router calls and gas estimates",
+    "allowance calldata simulations"
+  ],
+  "realApprovalsRequested": false,
+  "transactionsSigned": false,
+  "transactionsBroadcast": false,
+  "userWalletCreated": false,
+  "liveModeValidatedWithFunds": false
+}

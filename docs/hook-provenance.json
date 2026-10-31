@@ -1,0 +1,8 @@
+{
+  "address": "0x4e3468951D49f2EEa976eD0D6e75fFCb44a9a544",
+  "chainId": "4663",
+  "verifiedAt": "2026-09-08T09:37:35Z",
+  "runtimeMatch": "match",
+  "contract": "DopplerHookInitializer",
+  "source": "https://sourcify.dev/server/v2/contract/4663/0x4e3468951D49f2EEa976eD0D6e75fFCb44a9a544?fields=all"
+}
